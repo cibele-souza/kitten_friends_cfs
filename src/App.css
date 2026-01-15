@@ -1,0 +1,22 @@
+#root {
+  margin: 0 auto;
+  min-width: 100vw;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.app-title {
+  font-size: 70px;
+  margin-top: 50px;
+  margin-bottom: 30px;
+  color: rgb(36, 2, 58);
+  font-family: "Indie Flower", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
