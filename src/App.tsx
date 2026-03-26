@@ -1,7 +1,7 @@
 import { useState, useEffect, ChangeEvent } from 'react'
 
-import CardList from './components/cardlist/cardlist.component';
-import SearchBox from './components/searchbox/searchbox.component';
+import CardList from './components/cardlist/cardlist.component.tsx';
+import SearchBox from './components/searchbox/searchbox.component.tsx';
 import { getData } from './utils/data.utils';
 
 import './App.css'
@@ -13,7 +13,7 @@ export type Kitten = {
 }
 
 const App = () => {
-   const [searchField, setSearchField] = useState('')
+   const [searchField, setSearchField] = useState('') 
    const [kittens, setKittens] = useState<Kitten[]>([]);
    const [filteredKittens, setFilteredKittens] = useState<Kitten[]>([]);
 
