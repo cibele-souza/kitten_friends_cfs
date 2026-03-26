@@ -1,6 +1,14 @@
+import { Kitten } from '../../App';
+
 import './card.styles.css'
 
-const Card = ({ name, email, id }) => {   // instead of (props), we destructure the props object => name, email
+type CardProps = {
+   kitten: Kitten;
+}
+
+export const Card = ({ kitten }: CardProps) => {
+   const { id, name, email } = kitten
+   
    return (
    <div className='card-container'>
       <img src={`https://robohash.org/${id}?set=set4`} />
@@ -11,6 +19,5 @@ const Card = ({ name, email, id }) => {   // instead of (props), we destructure 
    ;
 };
 
-export default Card;
 
 
